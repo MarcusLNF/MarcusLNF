@@ -181,8 +181,8 @@ Technologies:
 
 If you'd like to collaborate or discuss projects:
 
-📧 Email: (add your email here)  
-💼 LinkedIn: (add your linkedin)  
+📧 Email: marcuslouricalf@gmail.com)
+💼 LinkedIn: [(add your linkedin) ](https://www.linkedin.com/in/marcus-louri%C3%A7al-neves-filho-150703241/) 
 
 ---
 
